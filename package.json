@@ -29,7 +29,7 @@
     "url-loader": "4.1.1"
   },
   "resolutions": {
-    "**/ua-parser-js": "2.0.10"
+    "**/ua-parser-js": "2.0.11"
   },
   "browserslist": {
     "production": [
